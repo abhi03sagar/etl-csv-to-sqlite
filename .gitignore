@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# SQLite Database (Output)
+*.db
+*.sqlite3
+
+# IDEs
+.vscode/
+.idea/# filepath: c:\Users\Abhinav Sagar\Documents\etl-csv-to-sqlite\.gitignore
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# SQLite Database (Output)
+*.db
+*.sqlite3
+
+# IDEs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
